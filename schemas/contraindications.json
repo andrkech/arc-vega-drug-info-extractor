@@ -1,0 +1,10 @@
+{
+    "contraindications": [
+        {
+            "subject": "string (The specific disease, state, or scenario where the drug must NOT be used, e.g., 'Severe renal impairment', 'Hypersensitivity to active substance', 'Concomitant use with MAOIs', 'Pregnancy', 'Lactation', 'Fertility problems')",
+            "reason": "string (The underlying cause or classification, e.g., 'Hypersensitivity', 'Drug Interaction')",
+            "contraindication_score": "integer (Score 0-5: 5=Absolute/Hard stop, 4=Strong relative, 3=Weak relative, 2=Special precaution, 1=Minor concern, 0=None)",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ]
+}

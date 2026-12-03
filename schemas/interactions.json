@@ -1,0 +1,10 @@
+{
+    "interactions": [
+        {
+            "interacting_agent": "string (The agent with which the drug interacts)",
+            "outcome_and_guidance": "string (The clinical result of the interaction and the recommended action, e.g., 'Increased plasma concentrations of amitriptyline; consider dose reduction', 'Risk of serotonin syndrome; avoid concomitant use')",
+            "interaction_score": "integer (Score 0-5: 5=Major/High harm, 4=Significant/Avoid, 3=Moderate/Dose adjust, 2=Minor/Monitor, 1=Theoretical, 0=None)",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ]
+}

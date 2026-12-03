@@ -1,0 +1,42 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Secrets, Credentials & Local Configs
+.env
+.env.*
+*.pem
+*.key
+*.token
+credentials.json
+
+# Caches & IDEs
+.vscode/
+.idea/
+.pytest_cache/
+.ipynb_checkpoints/
+*.swp
+
+# Execution Outputs, Logs & Temp Files
+logs/
+outputs/
+test_output/
+*.log
+scratch/
+temp_*/
+
+# Large Dataset Archives (hosted on GitHub Releases, not checked into git)
+*.tar.gz
+*.zip
+*.7z
+data/raw/
+data/mhra_clusters_dataset/

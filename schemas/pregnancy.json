@@ -1,0 +1,10 @@
+{
+    "pregnancy_and_lactation": [
+        {
+            "category": "string (The topic or phase: 'Pregnancy', 'Lactation', 'Breast-feeding', 'Fertility', 'Women of childbearing potential')",
+            "summary_or_recommendation": "string (Clinical advice, recommendation, or safety warning regarding use during this period)",
+            "risk_score": "integer (Score 0-5: 5=Contraindicated/Absolute stop, 4=Not recommended, 3=Use with caution/Risk-benefit assessment, 2=Low risk/Monitor, 1=No evidence of harm, 0=Safe)",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ]
+}

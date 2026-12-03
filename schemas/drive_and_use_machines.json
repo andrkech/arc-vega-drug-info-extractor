@@ -1,0 +1,12 @@
+{
+    "effects_on_driving_and_machines": [
+        {
+            "impact_level": "string (EMA SmPC standard classification: 'No or negligible influence', 'Minor influence', 'Moderate influence', 'Major influence', or 'Unstudied / Unknown')",
+            "symptoms_or_effects": "string (Key symptoms causing impairment, e.g., 'Drowsiness, dizziness, somnolence, blurred vision, sudden sleep episodes, impaired motor coordination')",
+            "guidance_and_precautions": "string (Clinical advice or restriction for patients, e.g., 'Do not drive or operate machinery if affected', 'Caution should be exercised when driving', 'Avoid driving within 12 hours of administration')",
+            "exacerbating_factors": "string (Factors that worsen driving impairment, e.g., 'Concomitant alcohol use, co-administration of CNS depressants, sleep deprivation, higher doses')",
+            "impairment_score": "integer (Score 0-5: 5=Absolute prohibition/Sudden sleep episodes, 4=Major influence/Do not drive, 3=Moderate influence/Refrain if affected, 2=Minor influence/Caution, 1=Negligible/Minimal concern, 0=No influence/No effect)",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ]
+}

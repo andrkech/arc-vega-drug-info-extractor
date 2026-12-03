@@ -1,0 +1,9 @@
+{
+    "side_effects": [
+        {
+            "side_effect": "string (The specific MedDRA term or medical name of the adverse reaction, excluding frequency qualifiers. e.g., 'Nausea', 'Thrombocytopenia', 'QT prolongation')",
+            "frequency": "string (How often is the side effect presented. Use standard terms if available: 'Very common', 'Common', 'Uncommon', 'Rare', 'Very rare', 'Not known')",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ]
+}

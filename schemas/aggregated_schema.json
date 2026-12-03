@@ -1,0 +1,92 @@
+{
+    "drug_key": "string (The title of the drug product)",
+    "indications": [
+        {
+            "condition": "string (The core name of the medical condition or disease, e.g., 'Major depressive disorder', 'Renal impairment')",
+            "intent": "string (The goal of the therapy, e.g., 'Treatment', 'Prophylaxis', 'Prevention of relapse')",
+            "benefit_score": "integer (Score 0-5 indicating the strength of recommendation/benefit: 5=Strong guideline/large benefit, 4=Good benefit, 3=Moderate, 2=Low, 1=Minimal, 0=No proven benefit)",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ],
+    "dosages": [
+        {
+            "indication": "string (The specific medical condition for this dosage block. Examples: 'Major depressive disorder', 'Neuropathic pain', 'Panic disorder'. Use 'All indications' if the rule applies globally.)",
+            "demographics": "string (The target population subset defined by age group or patient category, e.g., 'Adults', 'Elderly', 'Children 6-10 years', 'Pregnant', 'Lactating',)",
+            "clinical_observations": "string (Patient-specific factors, comorbidities, genetic status, or biometrics requiring dosage modification, e.g., 'Renal impairment', 'CYP2D6 poor metabolisers', 'weight > 70 kg')",
+            "monitoring": "string (Criteria for monitoring, how often and what to monitor)",
+            "toxicity": "string (Criteria for toxicity, what to monitor and when)",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)",
+            "initial_dosage": {
+                "value": "string (The numeric amount or range of the active ingredient. distinct from unit. e.g., '10', '10-25', '0.5')",
+                "unit": "string (The standard measurement unit of the value, e.g., 'mg', 'mL', 'mg/kg')",
+                "frequency": "string (The timing or repetition of the dose, e.g., 'once daily', 'twice daily', 'in the evening')",
+                "dosage_duration": "string (The specific duration for *this* dosage phase only, e.g., 'Days 1-4', 'for the first week')",
+                "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+            },
+            "maintenance_dosage": {
+                "value": "string (The numeric amount or range for the ongoing therapeutic dose, e.g., '10', '20')",
+                "unit": "string (The standard measurement unit, e.g., 'mg')",
+                "frequency": "string (The timing or repetition of the dose, e.g., 'once daily', 'in the evening')",
+                "dosage_duration": "string (The duration of the maintenance phase, e.g., '6 months', 'indefinitely', 'until remission')",
+                "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+            },
+            "max_dose_daily": {
+                "value": "string (The absolute maximum numeric amount allowed per 24-hour period)",
+                "unit": "string (The measurement unit, e.g., 'mg')",
+                "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+            },
+            "max_dose_single": {
+                "value": "string (The absolute maximum numeric amount allowed in one single administration)",
+                "unit": "string (The measurement unit, e.g., 'mg')",
+                "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+            },
+            "titrations_schedule": "string (Step-by-step instructions for increasing or decreasing the dose, including increments and time intervals, e.g., 'Increase by 25 mg every other day')",
+            "titration_evidence": "string (Verbatim citation from the source text. Do not summarize.)",
+            "adjustments": [
+                {
+                    "condition": "string (The specific trigger or scenario requiring a change, e.g., 'Adverse reactions occur', 'Concomitant use with strong CYP3A4 inducers')",
+                    "instruction": "string (The mandatory action to take when the condition is met, e.g., 'Reduce dose by 50%', 'Discontinue treatment')",
+                    "adjustment_score": "integer (Score 0-5 for the necessity of this adjustment: 5=Critical/Hard stop, 3=Proceed with mitigation, 1=Minor note)",
+                    "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+                }
+            ],
+            "administration_duration": "List['string'] (The total recommended length of treatment or the expected time until therapeutic response, e.g., 'At least 6 months after recovery', 'Long-term', 'Response usually seen within 2-4 weeks')",
+            "administration_method": {
+                "route": "string (The path of delivery, e.g., 'Oral', 'Intravenous')",
+                "instructions": "string (Specific handling or consumption rules, e.g., 'Swallow whole', 'Take with or without food', 'Do not chew')",
+                "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+            }
+        }
+    ],
+    "contraindications": [
+        {
+            "subject": "string (The specific disease, state, or scenario where the drug must NOT be used, e.g., 'Severe renal impairment', 'Hypersensitivity to active substance', 'Concomitant use with MAOIs', 'Pregnancy', 'Lactation', 'Fertility problems')",
+            "reason": "string (The underlying cause or classification, e.g., 'Hypersensitivity', 'Drug Interaction')",
+            "contraindication_score": "integer (Score 0-5: 5=Absolute/Hard stop, 4=Strong relative, 3=Weak relative, 2=Special precaution, 1=Minor concern, 0=None)",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ],
+    "side_effects": [
+        {
+            "side_effect": "string (The specific MedDRA term or medical name of the adverse reaction, excluding frequency qualifiers. e.g., 'Nausea', 'Thrombocytopenia', 'QT prolongation', 'Pregnancy', 'Lactation', 'Fertility problems')",
+            "frequency": "string (How often is the side effect presented. Use standard terms if available: 'Very common', 'Common', 'Uncommon', 'Rare', 'Very rare', 'Not known')",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ],
+    "interactions": [
+        {
+            "interacting_agent": "string (The agent with which the drug interacts)",
+            "outcome_and_guidance": "string (The clinical result of the interaction and the recommended action, e.g., 'Increased plasma concentrations of amitriptyline; consider dose reduction', 'Risk of serotonin syndrome; avoid concomitant use')",
+            "interaction_score": "integer (Score 0-5: 5=Major/High harm, 4=Significant/Avoid, 3=Moderate/Dose adjust, 2=Minor/Monitor, 1=Theoretical, 0=None)",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ],
+    "warnings_and_precautions": [
+        {
+            "subject": "string (The headline or topic of the warning, e.g., 'Suicide/suicidal thoughts', 'QT interval prolongation', 'Serotonin Syndrome')",
+            "reason": "string (The detailed explanation of the risk, physiological mechanism, or required monitoring instructions associated with this subject)",
+            "caution_score": "integer (Score 0-5: 5=High risk/Frailty/Falls, 4=Significant stability issues, 3=Moderate risk requiring plan, 2=Mild concern, 1=Minimal, 0=None)",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ]
+}

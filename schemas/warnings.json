@@ -1,0 +1,10 @@
+{
+    "warnings_and_precautions": [
+        {
+            "subject": "string (The headline or topic of the warning, e.g., 'Suicide/suicidal thoughts', 'QT interval prolongation', 'Serotonin Syndrome', 'Pregnancy', 'Lactation', 'Fertility problems')",
+            "reason": "string (The detailed explanation of the risk, physiological mechanism, or required monitoring instructions associated with this subject)",
+            "caution_score": "integer (Score 0-5: 5=High risk/Frailty/Falls, 4=Significant stability issues, 3=Moderate risk requiring plan, 2=Mild concern, 1=Minimal, 0=None)",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ]
+}

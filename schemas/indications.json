@@ -1,0 +1,11 @@
+{
+    "drug_key": "string (The title of the drug product)",
+    "indications": [
+        {
+            "condition": "string (The core name of the medical condition or disease, e.g., 'Major depressive disorder', 'Renal impairment')",
+            "intent": "string (The goal of the therapy, e.g., 'Treatment', 'Prophylaxis', 'Prevention of relapse')",
+            "benefit_score": "integer (Score 0-5 indicating the strength of recommendation/benefit: 5=Strong guideline/large benefit, 4=Good benefit, 3=Moderate, 2=Low, 1=Minimal, 0=No proven benefit)",
+            "evidence": "string (Verbatim citation from the source text. Do not summarize.)"
+        }
+    ]
+}
