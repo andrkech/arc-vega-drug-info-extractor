@@ -19,9 +19,7 @@ Developed by the **Institute for Language and Speech Processing (ILSP)** at the 
 
 This project received computing access on the **HPC Vega** supercomputer (IZUM, Slovenia) through the **European High Performance Computing Joint Undertaking (EuroHPC JU)**:
 
-> *The acquisition and operation of HPC Vega is funded jointly by the EuroHPC Joint Undertaking, through the European Union's Connecting Europe Facility and the Horizon 2020 research and innovation program, as well as the Participating State Slovenia. The operation HPC RIVR is partly co-funded by the European Union through the European Regional Development Fund and by the Ministry for Science, Education and Sport of the Republic of Slovenia.*
->
-> *We acknowledge the European High Performance Computing Joint Undertaking (EuroHPC JU) for awarding this project access to the EuroHPC supercomputer Vega, hosted by IZUM (Slovenia), under Development Access grant agreement No **2025D12-161**.*
+> *We acknowledge the EuroHPC Joint Undertaking for awarding this project access to the EuroHPC supercomputer Vega, hosted by IZUM (Slovenia) and the Vega consortium through a EuroHPC Development Access call (project **2025D12-161**).*
 
 ---
 
